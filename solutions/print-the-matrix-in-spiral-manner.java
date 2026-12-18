@@ -1,6 +1,6 @@
 // print-the-matrix-in-spiral-manner
 // https://takeuforward.org/plus/dsa/problems/print-the-matrix-in-spiral-manner
-// Status: Accepted | Time: 0.624s | Memory: 63.73 KiB
+// Status: Accepted | Time: 0.661s | Memory: 66.03 KiB
 
 import java.util.*;
 class Solution {
@@ -16,12 +16,14 @@ class Solution {
             l.add(matrix[i][coln]);
         }
         coln--;
-        if(row1<=rown){
+        //if a matrix is only one row
+        if(row1<=rown){ 
         for(int j=coln;j>=col1;j--){
             l.add(matrix[rown][j]);
         }
         rown--;
         }
+        // if the matrix is only one column
         if(col1<=coln){
         for(int i=rown;i>=row1;i--){
             l.add(matrix[i][col1]);

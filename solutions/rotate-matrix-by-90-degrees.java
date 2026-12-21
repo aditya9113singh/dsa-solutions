@@ -1,6 +1,6 @@
 // rotate-matrix-by-90-degrees
 // https://takeuforward.org/plus/dsa/problems/rotate-matrix-by-90-degrees
-// Status: Accepted | Time: 0.699s | Memory: 66.73 KiB
+// Status: Accepted | Time: 0.573s | Memory: 62.57 KiB
 
 class Solution {
     public void rotateMatrix(int[][] matrix) {
